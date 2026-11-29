@@ -1,0 +1,12 @@
+puesto,sector,etf,fase_n,fase,mansfield,rs_pend,ma30_pend,ret_3m,ret_6m,dist_max_52s,nota
+1,Consumo básico,XLP,2.0,2 · AVANCE,9.45,6.88,1.85,9.17,13.3,-0.86,90.9
+2,Salud,XLV,2.0,2 · AVANCE,14.24,2.7,4.06,8.03,24.25,-4.22,90.5
+3,Financiero,XLF,2.0,2 · AVANCE,4.97,4.92,1.83,-1.27,11.6,-4.8,70.9
+4,Energía,XLE,2.0,2 · AVANCE,7.34,-12.38,2.0,-1.03,11.0,-12.09,68.6
+5,Inmobiliario,XLRE,2.0,2 · AVANCE,2.48,5.85,0.37,0.07,2.07,-4.18,63.2
+6,Consumo discrecional,XLY,3.0,3 · TECHO,1.95,7.98,0.26,2.58,-0.33,-3.44,52.9
+7,Materiales,XLB,3.0,3 · TECHO,2.68,1.94,0.13,-1.49,2.81,-4.54,47.0
+8,Utilities,XLU,3.0,3 · TECHO,-1.23,4.9,-0.92,3.09,-0.2,-7.08,43.4
+9,Comunicaciones,XLC,4.0,4 · CAÍDA,-5.48,10.79,-1.58,-4.56,-6.55,-9.92,25.5
+10,Industrial,XLI,4.0,4 · CAÍDA,-3.8,2.51,-0.56,-6.29,-3.88,-11.79,24.5
+11,Tecnología,XLK,1.0,1 · BASE,-3.88,-8.02,1.31,-13.65,-15.96,-21.21,22.6
